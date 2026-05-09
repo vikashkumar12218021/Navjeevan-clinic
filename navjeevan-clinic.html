@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navjeevan Clinic | Dr. Ramandeep Singh | Best Doctor in Phagwara, Punjab</title>
+<meta name="description" content="Navjeevan Clinic — Phagwara's most trusted healthcare clinic. Dr. Ramandeep Singh. Expert medical care, personalized treatment, 4.9★ rated. Book your appointment today.">
+<meta name="keywords" content="Navjeevan Clinic Phagwara, best doctor in Phagwara, Dr Ramandeep Singh, best clinic Phagwara, healthcare clinic Punjab, general physician Phagwara, family doctor Phagwara Punjab">
+<meta property="og:title" content="Navjeevan Clinic | Dr. Ramandeep Singh | Phagwara, Punjab">
+<meta property="og:description" content="Advanced healthcare with compassion and trust. 4.9★ rated clinic in Phagwara. Book your appointment today.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#050e1f;
+  --navy2:#0a1628;
+  --navy3:#0d1f3c;
+  --blue:#1a6ef5;
+  --blue-light:#3b8bff;
+  --cyan:#06b6d4;
+  --emerald:#10b981;
+  --emerald-light:#34d399;
+  --gold:#f59e0b;
+  --white:#ffffff;
+  --off-white:#f8faff;
+  --glass:rgba(255,255,255,0.06);
+  --glass2:rgba(255,255,255,0.1);
+  --border:rgba(255,255,255,0.12);
+  --text-muted:rgba(255,255,255,0.6);
+  --text-dim:rgba(255,255,255,0.35);
+  --shadow:0 25px 60px rgba(0,0,0,0.5);
+  --shadow-card:0 8px 32px rgba(0,0,0,0.3);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Outfit',sans-serif;
+  background:var(--navy);
+  color:var(--white);
+  overflow-x:hidden;
+  cursor:none;
+}
+/* CUSTOM CURSOR */
+.cursor{
+  position:fixed;width:12px;height:12px;
+  background:var(--emerald);border-radius:50%;
+  pointer-events:none;z-index:9999;
+  transition:transform .15s ease;mix-blend-mode:screen;
+}
+.cursor-ring{
+  position:fixed;width:36px;height:36px;
+  border:1.5px solid rgba(16,185,129,0.5);
+  border-radius:50%;pointer-events:none;z-index:9998;
+  transition:transform .35s ease,opacity .2s;
+}
+ 
+/* SCROLLBAR */
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--navy)}
+::-webkit-scrollbar-thumb{background:var(--emerald);border-radius:2px}
+ 
+/* NAVBAR */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:0 2rem;
+  background:rgba(5,14,31,0.8);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  height:70px;
+  transition:all .3s;
+}
+.nav-logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;font-weight:700;
+  color:var(--white);letter-spacing:0.02em;
+}
+.nav-logo span{color:var(--emerald)}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{
+  color:var(--text-muted);text-decoration:none;
+  font-size:.9rem;font-weight:500;letter-spacing:.03em;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{
+  background:linear-gradient(135deg,var(--emerald),var(--cyan));
+  color:var(--white);border:none;
+  padding:.6rem 1.4rem;border-radius:50px;
+  font-family:'Outfit',sans-serif;
+  font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:opacity .2s,transform .2s;
+}
+.nav-cta:hover{opacity:.9;transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:24px;height:2px;background:var(--white);border-radius:2px;transition:.3s}
+ 
+/* HERO */
+#hero{
+  min-height:100vh;
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(26,110,245,0.25) 0%,transparent 60%),
+             radial-gradient(ellipse 60% 40% at 80% 50%,rgba(16,185,129,0.15) 0%,transparent 60%),
+             var(--navy);
+  display:flex;align-items:center;
+  padding:100px 2rem 60px;
+  position:relative;overflow:hidden;
+}
+.hero-bg-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.hero-orb{
+  position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;
+}
+.hero-orb-1{width:500px;height:500px;background:rgba(26,110,245,0.2);top:-200px;right:-100px}
+.hero-orb-2{width:400px;height:400px;background:rgba(16,185,129,0.15);bottom:-100px;left:-100px}
+.hero-content{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;align-items:center;width:100%;
+  position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(16,185,129,0.12);
+  border:1px solid rgba(16,185,129,0.3);
+  color:var(--emerald-light);
+  padding:.4rem 1rem;border-radius:50px;
+  font-size:.8rem;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:1.5rem;
+}
+.hero-badge::before{
+  content:'';width:7px;height:7px;
+  background:var(--emerald);border-radius:50%;
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+.hero-h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.8rem,5vw,4.2rem);
+  font-weight:700;line-height:1.1;
+  margin-bottom:1.5rem;
+  letter-spacing:-0.02em;
+}
+.hero-h1 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--emerald-light),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero-sub{
+  color:var(--text-muted);font-size:1.1rem;
+  line-height:1.7;margin-bottom:2.5rem;max-width:480px;
+}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--blue),var(--blue-light));
+  color:var(--white);border:none;
+  padding:.85rem 2rem;border-radius:50px;
+  font-family:'Outfit',sans-serif;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  display:flex;align-items:center;gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+  box-shadow:0 4px 20px rgba(26,110,245,0.4);
+  text-decoration:none;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(26,110,245,0.5)}
+.btn-whatsapp{
+  background:linear-gradient(135deg,#25d366,#128c7e);
+  color:var(--white);border:none;
+  padding:.85rem 2rem;border-radius:50px;
+  font-family:'Outfit',sans-serif;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  display:flex;align-items:center;gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+  box-shadow:0 4px 20px rgba(37,211,102,0.3);
+  text-decoration:none;
+}
+.btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(37,211,102,0.4)}
+.btn-outline{
+  background:transparent;
+  color:var(--white);
+  border:1px solid var(--border);
+  padding:.85rem 2rem;border-radius:50px;
+  font-family:'Outfit',sans-serif;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  display:flex;align-items:center;gap:.5rem;
+  transition:background .2s,border-color .2s;
+  text-decoration:none;
+}
+.btn-outline:hover{background:var(--glass2);border-color:rgba(255,255,255,0.25)}
+.hero-features{
+  display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem;
+}
+.hero-feature{
+  display:flex;align-items:center;gap:.4rem;
+  color:var(--text-muted);font-size:.85rem;
+}
+.hero-feature svg{color:var(--emerald);flex-shrink:0}
+/* HERO CARD */
+.hero-right{position:relative}
+.hero-doctor-card{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  border:1px solid var(--border);
+  border-radius:24px;overflow:hidden;
+  position:relative;
+  box-shadow:var(--shadow);
+}
+.hero-card-header{
+  background:linear-gradient(135deg,rgba(26,110,245,0.3),rgba(16,185,129,0.2));
+  padding:2rem;text-align:center;
+  border-bottom:1px solid var(--border);
+}
+.doctor-avatar{
+  width:120px;height:120px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  margin:0 auto 1rem;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:3rem;font-weight:700;color:var(--white);
+  border:3px solid rgba(255,255,255,0.2);
+  position:relative;
+}
+.doctor-avatar::after{
+  content:'';position:absolute;inset:-4px;
+  border-radius:50%;border:2px solid var(--emerald);
+  animation:spin-slow 8s linear infinite;
+  border-top-color:transparent;border-right-color:transparent;
+}
+@keyframes spin-slow{to{transform:rotate(360deg)}}
+.doctor-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;font-weight:700;margin-bottom:.25rem;
+}
+.doctor-title{color:var(--emerald-light);font-size:.85rem;font-weight:500}
+.hero-card-body{padding:1.5rem}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.mini-stat{
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:12px;padding:1rem;text-align:center;
+}
+.mini-stat-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.6rem;font-weight:700;
+  background:linear-gradient(135deg,var(--emerald-light),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.mini-stat-label{color:var(--text-muted);font-size:.75rem;margin-top:.2rem}
+.book-form{display:flex;flex-direction:column;gap:.75rem}
+.form-input{
+  background:rgba(255,255,255,0.07);
+  border:1px solid var(--border);
+  border-radius:10px;padding:.7rem 1rem;
+  color:var(--white);font-family:'Outfit',sans-serif;
+  font-size:.9rem;outline:none;
+  transition:border-color .2s;width:100%;
+}
+.form-input::placeholder{color:var(--text-dim)}
+.form-input:focus{border-color:var(--emerald)}
+select.form-input option{background:var(--navy2);color:var(--white)}
+.btn-book{
+  background:linear-gradient(135deg,var(--emerald),var(--cyan));
+  color:var(--white);border:none;
+  padding:.8rem;border-radius:10px;
+  font-family:'Outfit',sans-serif;
+  font-size:.95rem;font-weight:700;cursor:pointer;
+  transition:opacity .2s,transform .2s;
+}
+.btn-book:hover{opacity:.9;transform:translateY(-1px)}
+ 
+/* FLOATING BADGES */
+.float-badge{
+  position:absolute;
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  border:1px solid var(--border);
+  border-radius:16px;padding:.7rem 1rem;
+  font-size:.8rem;font-weight:500;
+  display:flex;align-items:center;gap:.5rem;
+  box-shadow:var(--shadow-card);
+  animation:float 4s ease-in-out infinite;
+}
+.float-badge-1{top:-20px;left:-30px;animation-delay:0s}
+.float-badge-2{top:40%;right:-30px;animation-delay:1.5s}
+.float-badge-3{bottom:60px;left:-40px;animation-delay:.8s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:var(--emerald)}
+ 
+/* SECTION COMMON */
+section{padding:100px 2rem}
+.container{max-width:1200px;margin:0 auto}
+.section-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  color:var(--emerald-light);font-size:.8rem;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem;
+}
+.section-tag::before,.section-tag::after{
+  content:'';height:1px;width:30px;background:var(--emerald);
+}
+.section-h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,3rem);font-weight:700;
+  line-height:1.2;margin-bottom:1rem;
+}
+.section-h2 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--emerald-light),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.section-sub{color:var(--text-muted);font-size:1rem;max-width:550px;line-height:1.7}
+.text-center{text-align:center}
+.text-center .section-sub{margin:0 auto}
+ 
+/* STATS */
+#stats{
+  background:var(--navy2);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:80px 2rem;
+}
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:2rem;max-width:1000px;margin:0 auto;
+}
+.stat-card{
+  text-align:center;padding:2rem;
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;
+  transition:border-color .3s,transform .3s;
+  position:relative;overflow:hidden;
+}
+.stat-card::before{
+  content:'';position:absolute;
+  top:0;left:50%;transform:translateX(-50%);
+  width:60%;height:2px;
+  background:linear-gradient(90deg,transparent,var(--emerald),transparent);
+}
+.stat-card:hover{border-color:rgba(16,185,129,0.4);transform:translateY(-4px)}
+.stat-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:3rem;font-weight:700;
+  background:linear-gradient(135deg,var(--white),var(--emerald-light));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:.25rem;
+}
+.stat-label{color:var(--text-muted);font-size:.9rem;font-weight:500}
+.stat-icon{font-size:2rem;margin-bottom:.5rem}
+ 
+/* SERVICES */
+#services{
+  background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);
+}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.5rem;margin-top:4rem;
+}
+.service-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;padding:2rem;
+  transition:all .3s;position:relative;overflow:hidden;
+  cursor:pointer;
+}
+.service-card::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(26,110,245,0.05),rgba(16,185,129,0.05));
+  opacity:0;transition:opacity .3s;
+}
+.service-card:hover{
+  border-color:rgba(16,185,129,0.4);
+  transform:translateY(-6px);
+  box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+.service-card:hover::after{opacity:1}
+.service-icon{
+  width:56px;height:56px;border-radius:14px;
+  background:linear-gradient(135deg,rgba(16,185,129,0.2),rgba(6,182,212,0.2));
+  border:1px solid rgba(16,185,129,0.3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;margin-bottom:1.25rem;
+  transition:transform .3s;
+}
+.service-card:hover .service-icon{transform:scale(1.1) rotate(5deg)}
+.service-title{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;margin-bottom:.5rem}
+.service-desc{color:var(--text-muted);font-size:.88rem;line-height:1.6;margin-bottom:1.25rem}
+.service-link{
+  color:var(--emerald-light);font-size:.85rem;font-weight:600;
+  display:flex;align-items:center;gap:.3rem;
+  cursor:pointer;transition:gap .2s;
+}
+.service-card:hover .service-link{gap:.6rem}
+ 
+/* WHY US - BENTO */
+#why{background:var(--navy)}
+.bento-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-template-rows:auto auto;
+  gap:1.5rem;margin-top:4rem;
+}
+.bento-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;padding:2rem;
+  transition:all .3s;
+}
+.bento-card:hover{border-color:rgba(16,185,129,0.3);transform:translateY(-3px)}
+.bento-card.featured{
+  background:linear-gradient(135deg,rgba(26,110,245,0.2),rgba(16,185,129,0.15));
+  border-color:rgba(16,185,129,0.25);
+  grid-column:span 2;
+  display:flex;gap:2rem;align-items:center;
+}
+.bento-icon{font-size:2.5rem;margin-bottom:1rem}
+.bento-h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;margin-bottom:.5rem}
+.bento-p{color:var(--text-muted);font-size:.88rem;line-height:1.6}
+.bento-featured-img{
+  width:140px;height:140px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:4rem;
+}
+.bento-tag{
+  display:inline-block;
+  background:rgba(16,185,129,0.15);
+  border:1px solid rgba(16,185,129,0.3);
+  color:var(--emerald-light);
+  padding:.2rem .7rem;border-radius:50px;
+  font-size:.75rem;font-weight:600;margin-bottom:.75rem;
+}
+ 
+/* DOCTOR */
+#doctor{
+  background:linear-gradient(180deg,var(--navy2) 0%,var(--navy) 100%);
+}
+.doctor-layout{
+  display:grid;grid-template-columns:1fr 1.6fr;
+  gap:5rem;align-items:center;margin-top:4rem;
+}
+.doctor-card-big{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:24px;overflow:hidden;
+  text-align:center;
+}
+.doctor-card-top{
+  background:linear-gradient(135deg,rgba(26,110,245,0.3),rgba(16,185,129,0.2));
+  padding:3rem 2rem;
+}
+.doctor-avatar-big{
+  width:160px;height:160px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  margin:0 auto 1.5rem;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:4rem;font-weight:700;color:var(--white);
+  border:4px solid rgba(255,255,255,0.2);
+}
+.doctor-card-bottom{padding:2rem}
+.qual-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.qual-item{
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:10px;padding:.75rem;
+  font-size:.8rem;text-align:center;
+}
+.qual-item strong{display:block;color:var(--emerald-light);font-size:.75rem;margin-bottom:.2rem}
+.timeline{margin-top:2rem}
+.timeline-item{
+  display:flex;gap:1.5rem;padding-bottom:2rem;
+  position:relative;
+}
+.timeline-item::before{
+  content:'';position:absolute;left:20px;top:44px;bottom:0;
+  width:2px;background:linear-gradient(var(--emerald),transparent);
+}
+.timeline-item:last-child::before{display:none}
+.timeline-dot{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+}
+.timeline-year{color:var(--emerald-light);font-size:.8rem;font-weight:700;margin-bottom:.25rem}
+.timeline-h{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;margin-bottom:.25rem}
+.timeline-p{color:var(--text-muted);font-size:.85rem;line-height:1.5}
+ 
+/* TESTIMONIALS */
+#testimonials{
+  background:var(--navy2);
+  overflow:hidden;
+}
+.testimonials-track{display:flex;gap:1.5rem;margin-top:4rem}
+.testimonials-wrapper{overflow:hidden;position:relative}
+.testimonials-wrapper::before,.testimonials-wrapper::after{
+  content:'';position:absolute;top:0;bottom:0;width:100px;z-index:2;
+}
+.testimonials-wrapper::before{left:0;background:linear-gradient(90deg,var(--navy2),transparent)}
+.testimonials-wrapper::after{right:0;background:linear-gradient(-90deg,var(--navy2),transparent)}
+.testimonial-card{
+  flex-shrink:0;width:320px;
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;padding:1.75rem;
+}
+.stars{color:var(--gold);font-size:1rem;margin-bottom:.75rem;letter-spacing:2px}
+.testimonial-text{color:var(--text-muted);font-size:.9rem;line-height:1.6;margin-bottom:1.25rem}
+.testimonial-author{display:flex;align-items:center;gap:.75rem}
+.author-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),var(--emerald));
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.9rem;flex-shrink:0;
+}
+.author-name{font-weight:600;font-size:.9rem}
+.author-location{color:var(--text-muted);font-size:.8rem}
+.google-badge{
+  display:inline-flex;align-items:center;gap:.3rem;
+  font-size:.75rem;color:var(--text-dim);margin-top:.3rem;
+}
+.google-g{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,#4285f4,#34a853,#fbbc05,#ea4335);
+  flex-shrink:0;
+}
+ 
+/* MAP */
+#location{background:var(--navy)}
+.map-layout{
+  display:grid;grid-template-columns:1fr 1.4fr;
+  gap:3rem;margin-top:4rem;align-items:start;
+}
+.location-info{display:flex;flex-direction:column;gap:1rem}
+.location-item{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:16px;padding:1.25rem 1.5rem;
+  display:flex;align-items:flex-start;gap:1rem;
+  transition:border-color .2s;
+}
+.location-item:hover{border-color:rgba(16,185,129,0.3)}
+.location-icon{
+  width:40px;height:40px;border-radius:10px;
+  background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0;
+}
+.location-title{font-weight:600;font-size:.9rem;margin-bottom:.25rem}
+.location-val{color:var(--text-muted);font-size:.85rem;line-height:1.5}
+.map-frame{
+  border-radius:20px;overflow:hidden;
+  border:1px solid var(--border);
+  height:400px;position:relative;
+}
+.map-frame iframe{width:100%;height:100%;border:none;filter:brightness(.8) saturate(.8)}
+.map-overlay-btn{
+  position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);
+  background:var(--emerald);color:var(--white);
+  border:none;padding:.7rem 1.5rem;border-radius:50px;
+  font-family:'Outfit',sans-serif;font-size:.85rem;font-weight:600;
+  cursor:pointer;display:flex;align-items:center;gap:.4rem;
+  box-shadow:0 4px 20px rgba(16,185,129,0.4);
+}
+ 
+/* BLOG */
+#blog{
+  background:linear-gradient(180deg,var(--navy2) 0%,var(--navy) 100%);
+}
+.blog-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;margin-top:4rem;
+}
+.blog-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;overflow:hidden;
+  transition:all .3s;cursor:pointer;
+}
+.blog-card:hover{transform:translateY(-6px);border-color:rgba(16,185,129,0.3)}
+.blog-img{
+  height:180px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:4rem;
+  position:relative;
+  overflow:hidden;
+}
+.blog-img-1{background:linear-gradient(135deg,rgba(26,110,245,0.3),rgba(16,185,129,0.2))}
+.blog-img-2{background:linear-gradient(135deg,rgba(245,158,11,0.3),rgba(239,68,68,0.2))}
+.blog-img-3{background:linear-gradient(135deg,rgba(139,92,246,0.3),rgba(236,72,153,0.2))}
+.blog-body{padding:1.5rem}
+.blog-cat{
+  color:var(--emerald-light);font-size:.75rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:.5rem;
+}
+.blog-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.2rem;font-weight:700;margin-bottom:.5rem;line-height:1.4;
+}
+.blog-excerpt{color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem}
+.blog-meta{display:flex;align-items:center;gap:.5rem;color:var(--text-dim);font-size:.8rem}
+ 
+/* FAQ */
+#faq{background:var(--navy)}
+.faq-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1rem;margin-top:4rem;max-width:900px;margin-left:auto;margin-right:auto;
+}
+.faq-item{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:16px;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item.open{border-color:rgba(16,185,129,0.3)}
+.faq-q{
+  padding:1.25rem 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;cursor:pointer;font-weight:600;font-size:.9rem;
+  transition:color .2s;
+}
+.faq-item.open .faq-q{color:var(--emerald-light)}
+.faq-chevron{
+  width:24px;height:24px;border-radius:50%;
+  background:rgba(255,255,255,0.07);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;transition:transform .3s,background .2s;
+  font-size:.7rem;
+}
+.faq-item.open .faq-chevron{transform:rotate(180deg);background:rgba(16,185,129,0.2)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.5rem;color:var(--text-muted);font-size:.88rem;line-height:1.6;
+}
+.faq-a.open{max-height:200px;padding-bottom:1.25rem}
+ 
+/* CONTACT */
+#contact{
+  background:var(--navy2);
+  border-top:1px solid var(--border);
+}
+.contact-layout{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;margin-top:4rem;
+}
+.contact-cards{display:flex;flex-direction:column;gap:1rem}
+.contact-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:16px;padding:1.25rem 1.5rem;
+  display:flex;align-items:center;gap:1rem;
+  text-decoration:none;color:inherit;
+  transition:all .2s;
+}
+.contact-card:hover{border-color:rgba(16,185,129,0.3);transform:translateX(4px)}
+.contact-card-icon{
+  width:48px;height:48px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;flex-shrink:0;
+}
+.cc-green{background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.2)}
+.cc-blue{background:rgba(26,110,245,0.15);border:1px solid rgba(26,110,245,0.2)}
+.cc-red{background:rgba(239,68,68,0.15);border:1px solid rgba(239,68,68,0.2)}
+.cc-amber{background:rgba(245,158,11,0.15);border:1px solid rgba(245,158,11,0.2)}
+.cc-purple{background:rgba(139,92,246,0.15);border:1px solid rgba(139,92,246,0.2)}
+.contact-card-label{font-size:.75rem;color:var(--text-muted);margin-bottom:.2rem}
+.contact-card-val{font-weight:600;font-size:.95rem}
+.contact-form-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;padding:2rem;
+}
+.form-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;font-weight:700;margin-bottom:1.5rem;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.contact-form-card textarea.form-input{resize:vertical;min-height:100px}
+.form-success{
+  display:none;text-align:center;padding:2rem;
+  color:var(--emerald-light);
+}
+.form-success .big-check{font-size:3rem;margin-bottom:.5rem}
+ 
+/* FOOTER */
+footer{
+  background:var(--navy);
+  border-top:1px solid var(--border);
+  padding:60px 2rem 30px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:3rem;max-width:1200px;margin:0 auto;
+  padding-bottom:3rem;
+  border-bottom:1px solid var(--border);
+}
+.footer-brand{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.3rem;font-weight:700;margin-bottom:.75rem;
+}
+.footer-brand span{color:var(--emerald)}
+.footer-desc{color:var(--text-muted);font-size:.88rem;line-height:1.7;margin-bottom:1.5rem}
+.footer-social{display:flex;gap:.75rem}
+.social-btn{
+  width:38px;height:38px;border-radius:10px;
+  background:var(--glass);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;text-decoration:none;
+  transition:border-color .2s,transform .2s;
+}
+.social-btn:hover{border-color:rgba(16,185,129,0.4);transform:translateY(-2px)}
+.footer-col-title{font-weight:700;font-size:.9rem;margin-bottom:1.25rem;color:var(--white)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.footer-links a{
+  color:var(--text-muted);text-decoration:none;font-size:.88rem;
+  transition:color .2s;
+}
+.footer-links a:hover{color:var(--emerald-light)}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  padding-top:1.5rem;
+  display:flex;justify-content:space-between;align-items:center;
+  color:var(--text-dim);font-size:.8rem;
+}
+ 
+/* FLOATING BUTTONS */
+.floating-whatsapp{
+  position:fixed;bottom:90px;right:24px;z-index:900;
+  width:56px;height:56px;border-radius:50%;
+  background:linear-gradient(135deg,#25d366,#128c7e);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;cursor:pointer;
+  box-shadow:0 4px 20px rgba(37,211,102,0.5);
+  text-decoration:none;
+  animation:float 3s ease-in-out infinite;
+  transition:transform .2s;
+}
+.floating-whatsapp:hover{transform:scale(1.1) translateY(-3px)}
+.floating-call{
+  position:fixed;bottom:24px;right:24px;z-index:900;
+  width:56px;height:56px;border-radius:50%;
+  background:linear-gradient(135deg,#ef4444,#dc2626);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;cursor:pointer;
+  box-shadow:0 4px 20px rgba(239,68,68,0.5);
+  text-decoration:none;
+  animation:call-pulse 2s infinite;
+}
+@keyframes call-pulse{
+  0%,100%{box-shadow:0 4px 20px rgba(239,68,68,0.5)}
+  50%{box-shadow:0 4px 40px rgba(239,68,68,0.8),0 0 0 12px rgba(239,68,68,0.1)}
+}
+ 
+/* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+ 
+/* PAGE LOADER */
+#loader{
+  position:fixed;inset:0;background:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  z-index:9999;transition:opacity .5s ease;
+}
+.loader-inner{text-align:center}
+.loader-logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2rem;font-weight:700;margin-bottom:2rem;
+}
+.loader-logo span{color:var(--emerald)}
+.loader-bar{
+  width:200px;height:3px;background:rgba(255,255,255,0.1);
+  border-radius:2px;overflow:hidden;margin:0 auto;
+}
+.loader-fill{
+  height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--emerald));
+  border-radius:2px;transition:width .8s ease;
+}
+ 
+/* MOBILE NAV */
+@media(max-width:768px){
+  .nav-links{
+    display:none;flex-direction:column;gap:1rem;
+    position:fixed;top:70px;left:0;right:0;
+    background:rgba(5,14,31,0.97);
+    backdrop-filter:blur(20px);
+    padding:2rem;border-bottom:1px solid var(--border);
+  }
+  .nav-links.open{display:flex}
+  .hamburger{display:flex}
+  .hero-content{grid-template-columns:1fr}
+  .hero-right{display:none}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid{grid-template-columns:1fr}
+  .bento-grid{grid-template-columns:1fr}
+  .bento-card.featured{flex-direction:column;grid-column:span 1}
+  .doctor-layout{grid-template-columns:1fr}
+  .map-layout{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .contact-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .hero-btns{flex-direction:column}
+  section{padding:70px 1.5rem}
+}
+ 
+/* MARQUEE */
+.marquee-wrapper{overflow:hidden;padding:30px 0;background:rgba(255,255,255,0.02);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:marquee 20s linear infinite}
+.marquee-item{
+  display:flex;align-items:center;gap:.5rem;
+  color:var(--text-muted);font-size:.9rem;font-weight:500;white-space:nowrap;
+}
+.marquee-dot{width:6px;height:6px;border-radius:50%;background:var(--emerald);flex-shrink:0}
+@keyframes marquee{to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+ 
+<!-- PAGE LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">Navjeevan <span>Clinic</span></div>
+    <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+  </div>
+</div>
+ 
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+ 
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">Navjeevan <span>Clinic</span></div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#doctor">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="scrollTo('#contact')">Book Appointment</button>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">Phagwara's Most Trusted Clinic</div>
+      <h1 class="hero-h1">Advanced Healthcare With <em>Compassion</em> & Trust</h1>
+      <p class="hero-sub">Providing modern treatment, personalized care, and trusted medical services for families across Phagwara and Punjab. Your health is our highest priority.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Book Appointment
+        </a>
+        <a href="https://wa.me/919888504948" class="btn-whatsapp" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.63"/></svg>
+          WhatsApp Now
+        </a>
+        <a href="tel:+919888504948" class="btn-outline">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.9 11.5 19.79 19.79 0 01.85 3a2 2 0 012-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l.91-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.92z"/></svg>
+          Emergency Call
+        </a>
+      </div>
+      <div class="hero-features">
+        <div class="hero-feature">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          24/7 Support
+        </div>
+        <div class="hero-feature">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          15+ Years Experience
+        </div>
+        <div class="hero-feature">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          Trusted Clinic
+        </div>
+        <div class="hero-feature">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          Modern Equipment
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="float-badge float-badge-1">
+        <div class="badge-dot"></div>
+        <span>Available Now</span>
+      </div>
+      <div class="float-badge float-badge-2">
+        ⭐ <span>4.9 Google Rating</span>
+      </div>
+      <div class="float-badge float-badge-3">
+        🏥 <span>Verified Clinic</span>
+      </div>
+      <div class="hero-doctor-card">
+        <div class="hero-card-header">
+          <!-- Avatar letter R for Ramandeep -->
+          <div class="doctor-avatar">R</div>
+          <div class="doctor-name">Dr. Ramandeep Singh</div>
+          <div class="doctor-title">General Physician & Family Doctor — Phagwara, Punjab</div>
+        </div>
+        <div class="hero-card-body">
+          <div class="mini-stats">
+            <div class="mini-stat">
+              <div class="mini-stat-num">10K+</div>
+              <div class="mini-stat-label">Happy Patients</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num">15+</div>
+              <div class="mini-stat-label">Years Experience</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num">4.9</div>
+              <div class="mini-stat-label">Google Rating</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-num">24/7</div>
+              <div class="mini-stat-label">Emergency Care</div>
+            </div>
+          </div>
+          <div class="book-form">
+            <input class="form-input" type="text" placeholder="Your Full Name" id="hero-name">
+            <input class="form-input" type="tel" placeholder="Phone Number" id="hero-phone">
+            <input class="form-input" type="date" id="date-picker">
+            <select class="form-input">
+              <option value="">Select Department</option>
+              <option>General Consultation</option>
+              <option>Diabetes Care</option>
+              <option>Child Care</option>
+              <option>Emergency</option>
+              <option>Preventive Checkup</option>
+            </select>
+            <button class="btn-book" onclick="bookAppointment()">📅 Book Appointment Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- MARQUEE -->
+<div class="marquee-wrapper">
+  <div class="marquee-track">
+    <div class="marquee-item"><div class="marquee-dot"></div>General Consultation</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Diabetes Management</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Child Healthcare</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Blood Pressure Monitoring</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Emergency Care 24/7</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Preventive Health Checkups</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Family Healthcare</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Fever & Infection Treatment</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>General Consultation</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Diabetes Management</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Child Healthcare</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Blood Pressure Monitoring</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Emergency Care 24/7</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Preventive Health Checkups</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Family Healthcare</div>
+    <div class="marquee-item"><div class="marquee-dot"></div>Fever & Infection Treatment</div>
+  </div>
+</div>
+ 
+<!-- STATS -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-icon">👨‍⚕️</div>
+        <div class="stat-num" data-target="10000">0</div>
+        <div class="stat-label">Happy Patients</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">🏆</div>
+        <div class="stat-num" data-target="15">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">⚡</div>
+        <div class="stat-num" data-target="24">0</div>
+        <div class="stat-label">Hour Emergency Support</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-num" data-target="4.9" data-decimal="true">0</div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Our Services</div>
+      <h2 class="section-h2">Comprehensive <em>Medical Care</em><br>For Your Family</h2>
+      <p class="section-sub">From routine check-ups to emergency care, we provide a full spectrum of healthcare services tailored to your needs.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🩺</div>
+        <div class="service-title">General Consultation</div>
+        <p class="service-desc">Comprehensive health assessment and expert medical advice for all common illnesses and health concerns.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🍬</div>
+        <div class="service-title">Diabetes Care</div>
+        <p class="service-desc">Complete diabetes management including blood sugar monitoring, diet counseling, and medication management.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">❤️</div>
+        <div class="service-title">Blood Pressure Monitoring</div>
+        <p class="service-desc">Advanced hypertension monitoring and lifestyle modification for better cardiovascular health.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🌡️</div>
+        <div class="service-title">Fever Treatment</div>
+        <p class="service-desc">Rapid diagnosis and effective treatment for fever, infections, viral illnesses, and seasonal ailments.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">👶</div>
+        <div class="service-title">Child Care</div>
+        <p class="service-desc">Specialized pediatric care including vaccinations, growth monitoring, and child health consultations.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">👨‍👩‍👧</div>
+        <div class="service-title">Family Healthcare</div>
+        <p class="service-desc">Holistic healthcare for the entire family under one roof. Trusted by thousands of Punjab families.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔬</div>
+        <div class="service-title">Preventive Checkups</div>
+        <p class="service-desc">Comprehensive health screening packages to detect issues early and maintain your wellbeing.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🚨</div>
+        <div class="service-title">Emergency Care</div>
+        <p class="service-desc">Round-the-clock emergency medical services with rapid response and expert care available 24/7.</p>
+        <div class="service-link">Learn More →</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-h2">Punjab's <em>Premier</em><br>Healthcare Choice</h2>
+      <p class="section-sub">We combine medical expertise with genuine compassion to deliver an exceptional healthcare experience.</p>
+    </div>
+    <div class="bento-grid">
+      <div class="bento-card featured reveal-left">
+        <div class="bento-featured-img">👨‍⚕️</div>
+        <div>
+          <div class="bento-tag">⭐ 4.9 Google Rated</div>
+          <div class="bento-h3">Trusted by the Phagwara Community</div>
+          <p class="bento-p">Dr. Ramandeep Singh is one of Phagwara's most trusted and respected doctors, with 184 verified Google reviews and a 4.9★ rating. Known for attending emergencies even at 4AM, his patient-first approach and humble attitude have made Navjeevan Clinic the go-to healthcare destination for families across the region.</p>
+        </div>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">🔬</div>
+        <div class="bento-h3">Latest Technology</div>
+        <p class="bento-p">State-of-the-art diagnostic equipment for accurate and fast diagnosis every time.</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">💰</div>
+        <div class="bento-h3">Affordable Treatment</div>
+        <p class="bento-p">Premium healthcare at honest, transparent prices. We believe quality care should be accessible.</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">😊</div>
+        <div class="bento-h3">Friendly Staff</div>
+        <p class="bento-p">Our compassionate team ensures every patient feels welcomed, respected, and well-cared for.</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">🧼</div>
+        <div class="bento-h3">Hygienic Environment</div>
+        <p class="bento-p">We maintain the highest standards of cleanliness and hygiene throughout our clinic facilities.</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">🚑</div>
+        <div class="bento-h3">24/7 Emergency</div>
+        <p class="bento-p">Medical emergencies don't keep office hours. We're available around the clock for your urgent needs.</p>
+      </div>
+      <div class="bento-card reveal">
+        <div class="bento-icon">🎯</div>
+        <div class="bento-h3">Personalized Attention</div>
+        <p class="bento-p">Every patient is unique. We create personalized treatment plans tailored specifically to your health needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- DOCTOR PROFILE -->
+<section id="doctor">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Meet Your Doctor</div>
+      <h2 class="section-h2">Trusted, Experienced &amp; <em>Compassionate</em></h2>
+    </div>
+    <div class="doctor-layout">
+      <div class="reveal-left">
+        <div class="doctor-card-big">
+          <div class="doctor-card-top">
+            <!-- Avatar letter R for Ramandeep -->
+            <div class="doctor-avatar-big">R</div>
+            <div class="doctor-name" style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;margin-bottom:.25rem">Dr. Ramandeep Singh</div>
+            <div style="color:var(--emerald-light);font-size:.9rem;margin-bottom:1rem">General Physician & Family Doctor</div>
+            <div style="display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap">
+              <span style="background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.2);color:var(--emerald-light);padding:.3rem .8rem;border-radius:50px;font-size:.75rem">General Physician</span>
+              <span style="background:rgba(26,110,245,0.15);border:1px solid rgba(26,110,245,0.2);color:#93c5fd;padding:.3rem .8rem;border-radius:50px;font-size:.75rem">Family Doctor</span>
+              <span style="background:rgba(245,158,11,0.15);border:1px solid rgba(245,158,11,0.2);color:#fcd34d;padding:.3rem .8rem;border-radius:50px;font-size:.75rem">Diabetologist</span>
+            </div>
+          </div>
+          <div class="doctor-card-bottom">
+            <div class="qual-grid">
+              <div class="qual-item"><strong>Location</strong>Phagwara, Punjab</div>
+              <div class="qual-item"><strong>Experience</strong>15+ Years</div>
+              <div class="qual-item"><strong>Languages</strong>Hindi, Punjabi, English</div>
+              <div class="qual-item"><strong>Rating</strong>4.9 ⭐ (184 Reviews)</div>
+            </div>
+            <a href="https://wa.me/919888504948" class="btn-whatsapp" style="margin-top:1.25rem;justify-content:center">💬 Book via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <p style="color:var(--text-muted);font-size:1rem;line-height:1.8;margin-bottom:2rem">Dr. Ramandeep Singh is one of Phagwara's most trusted and respected doctors, serving the community with dedication and genuine compassion. Located on Banga Road in Phagwara, Navjeevan Clinic has earned a stellar 4.9★ rating across 184 Google reviews — a testament to his exceptional patient care. He is known for being available even in emergencies at odd hours, his humble attitude, and his thorough approach to diagnosis and treatment.</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot">🏥</div>
+            <div>
+              <div class="timeline-year">Location</div>
+              <div class="timeline-h">Phagwara, Jalandhar District, Punjab</div>
+              <p class="timeline-p">Banga Rd, opp. Gurdwara Singh Sabha old sabzi mandi, Patel Nagar, Hargobind Nagar, Phagwara — 144401.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">⏰</div>
+            <div>
+              <div class="timeline-year">Clinic Hours</div>
+              <div class="timeline-h">Mon–Wed, Fri–Sat: 8AM–2PM & 3–8PM | Thu: 8AM–2PM & 4–8PM</div>
+              <p class="timeline-p">Sunday OPD: 9:00 AM – 1:00 PM. Emergency care available — call for after-hours assistance.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">⭐</div>
+            <div>
+              <div class="timeline-year">Recognition</div>
+              <div class="timeline-h">4.9★ Google Rating — 184 Verified Reviews</div>
+              <p class="timeline-p">Consistently praised for professionalism, emergency availability, kindness, and thorough medical care.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">💬</div>
+            <div>
+              <div class="timeline-year">Patient Trust</div>
+              <div class="timeline-h">Available Even at 4AM for Emergencies</div>
+              <p class="timeline-p">Patients highlight Dr. Ramandeep's commitment to being there when it matters most — day or night.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Patient Reviews</div>
+      <h2 class="section-h2">What Our <em>Patients</em> Say</h2>
+      <p class="section-sub">Real stories from real patients who trusted us with their health.</p>
+    </div>
+  </div>
+  <div class="testimonials-wrapper" style="margin-top:3rem">
+    <div class="testimonials-track" id="testimonials-track">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Dr Ramandeep Singh attended an emergency situation at 4am in the morning when no one was available. He was an amazing help and gave assistance for weeks even after the incident. I will recommend Dr Ramandeep to everyone requiring professional service and quality health care advice."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Phagwara, Punjab</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I had a very positive experience at this clinic. The doctor was extremely understanding, patient, and took the time to listen carefully to my concerns. I truly appreciate the kindness and professionalism shown throughout my visit. Highly recommended."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Phagwara, Punjab</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I visited Navjeevan Clinic recently and was impressed by how well they manage everything. The doctor is knowledgeable, staff is courteous and helpful, and the clinic maintains good hygiene. I appreciate their professionalism and the way they communicate. Definitely recommend!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Hargobind Nagar, Punjab</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"One of the best doctors I've consulted. Extremely humble, attentive, and professional. Made me feel comfortable, explained my condition in detail, and the treatment really worked. You can trust him completely."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Phagwara, Punjab</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Very polite and understanding doctor. Best clinic — always ready for the patients. They got my work done in urgent. Very happy that I visited here. Will recommend to everyone in Phagwara."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Phagwara, Punjab</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Navjeevan Clinic has been a blessing for our family. The doctor's patience and thoroughness is unmatched. Every visit feels personalised — he never rushes and always listens. The clinic is clean, well-organised and very welcoming."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div>
+            <div class="author-name">Google Reviewer</div>
+            <div class="author-location">Banga Road, Phagwara</div>
+            <div class="google-badge"><div class="google-g"></div> Google Review</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- LOCATION -->
+<section id="location">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-h2">Conveniently <em>Located</em><br>in Phagwara, Punjab</h2>
+    </div>
+    <div class="map-layout">
+      <div class="location-info reveal-left">
+        <div class="location-item">
+          <div class="location-icon">📍</div>
+          <div>
+            <div class="location-title">Address</div>
+            <div class="location-val">Banga Rd, opp. Gurdwara Singh Sabha<br>old sabzi mandi, Patel Nagar,<br>Hargobind Nagar, Phagwara — 144401</div>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-icon">🕐</div>
+          <div>
+            <div class="location-title">Clinic Timings</div>
+            <div class="location-val">Mon–Wed, Fri–Sat: 8AM–2PM &amp; 3–8PM<br>Thursday: 8AM–2PM &amp; 4–8PM<br>Sunday: 9AM–1PM</div>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-icon">📞</div>
+          <div>
+            <div class="location-title">Phone / WhatsApp</div>
+            <div class="location-val">+91 98885 04948</div>
+          </div>
+        </div>
+        <div class="location-item">
+          <div class="location-icon">⭐</div>
+          <div>
+            <div class="location-title">Google Rating</div>
+            <div class="location-val">4.9★ — 184 Verified Reviews</div>
+          </div>
+        </div>
+        <a href="https://maps.app.goo.gl/mq8qXMqr4NgZEAjk9" target="_blank" class="btn-primary" style="justify-content:center;margin-top:.5rem">
+          🗺️ Open in Google Maps
+        </a>
+      </div>
+      <!-- Updated map embed with correct coordinates: 31.2194778, 75.7767837 -->
+      <div class="map-frame reveal-right">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.23!2d75.7767837!3d31.2194778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391af5c87f3a4fa1%3A0xfcf621ddb452cdf4!2snavjeevan%20Clinic!5e0!3m2!1sen!2sin!4v1700000000000"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a href="https://maps.app.goo.gl/mq8qXMqr4NgZEAjk9" target="_blank" class="map-overlay-btn">
+          📍 Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- BLOG -->
+<section id="blog">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Health Tips</div>
+      <h2 class="section-h2">Latest <em>Health</em> Articles</h2>
+      <p class="section-sub">Expert health advice and seasonal tips from Dr. Ramandeep Singh to keep you and your family healthy.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card reveal">
+        <div class="blog-img blog-img-1">🩸</div>
+        <div class="blog-body">
+          <div class="blog-cat">Diabetes Care</div>
+          <div class="blog-title">Managing Diabetes in Punjab's Climate: A Complete Guide</div>
+          <p class="blog-excerpt">Understanding how Punjab's seasonal heat and winter affect blood sugar levels and what to do about it...</p>
+          <div class="blog-meta">
+            <span>Dr. Ramandeep Singh</span>
+            <span>•</span>
+            <span>5 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img blog-img-2">🌾</div>
+        <div class="blog-body">
+          <div class="blog-cat">Seasonal Health</div>
+          <div class="blog-title">Monsoon Health Tips: Protecting Your Family This Rainy Season</div>
+          <p class="blog-excerpt">The monsoon season brings relief from heat but also dengue, malaria, and waterborne diseases. Here's how to stay safe...</p>
+          <div class="blog-meta">
+            <span>Dr. Ramandeep Singh</span>
+            <span>•</span>
+            <span>4 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card reveal">
+        <div class="blog-img blog-img-3">👶</div>
+        <div class="blog-body">
+          <div class="blog-cat">Child Health</div>
+          <div class="blog-title">Vaccination Schedule Every Punjab Parent Must Follow</div>
+          <p class="blog-excerpt">A complete guide to childhood vaccinations in India — what vaccines, when to get them, and common myths debunked...</p>
+          <div class="blog-meta">
+            <span>Dr. Ramandeep Singh</span>
+            <span>•</span>
+            <span>6 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-h2">Frequently Asked <em>Questions</em></h2>
+      <p class="section-sub">Everything you need to know before visiting our clinic.</p>
+    </div>
+    <div class="faq-grid" style="margin-top:3rem">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          How do I book an appointment?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          You can book an appointment through our website's booking form, call us at +91 98885 04948, message us on WhatsApp, or simply walk in during clinic hours. Same-day appointments are usually available.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          What are the clinic timings?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          Mon–Wed, Fri–Sat: 8:00 AM – 2:00 PM & 3:00 PM – 8:00 PM. Thursday: 8:00 AM – 2:00 PM & 4:00 PM – 8:00 PM. Sunday: 9:00 AM – 1:00 PM. Emergency services are available 24/7 — call anytime.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Are emergency services available?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          Yes, absolutely. Dr. Ramandeep Singh is known to attend emergencies even at odd hours. Call +91 98885 04948 anytime — day or night. Patients have reached him as early as 4AM with great response.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Is online consultation available?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          Yes! We offer online/video consultations via WhatsApp or phone for follow-up visits and minor concerns. Book through our website or WhatsApp us at +91 98885 04948 to schedule a teleconsultation.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          What payment methods are accepted?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          We accept cash, all UPI apps (GPay, PhonePe, Paytm), credit/debit cards, and health insurance. Pricing is always transparent and affordable.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Does the doctor speak Punjabi and Hindi?
+          <div class="faq-chevron">▼</div>
+        </div>
+        <div class="faq-a">
+          Yes! Dr. Ramandeep Singh is fluent in Punjabi, Hindi, and English. Our entire staff speaks Punjabi and Hindi natively, so you'll always feel at home and fully understood.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-h2">Your Health Matters. <em>Let's Talk.</em></h2>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-cards reveal-left">
+        <a href="https://wa.me/919888504948" class="contact-card" target="_blank">
+          <div class="contact-card-icon cc-green">💬</div>
+          <div>
+            <div class="contact-card-label">WhatsApp</div>
+            <div class="contact-card-val">+91 98885 04948</div>
+          </div>
+        </a>
+        <a href="tel:+919888504948" class="contact-card">
+          <div class="contact-card-icon cc-blue">📞</div>
+          <div>
+            <div class="contact-card-label">Phone</div>
+            <div class="contact-card-val">+91 98885 04948</div>
+          </div>
+        </a>
+        <a href="https://maps.app.goo.gl/mq8qXMqr4NgZEAjk9" class="contact-card" target="_blank">
+          <div class="contact-card-icon cc-red">🗺️</div>
+          <div>
+            <div class="contact-card-label">Google Maps</div>
+            <div class="contact-card-val">Get Directions to Navjeevan Clinic</div>
+          </div>
+        </a>
+        <div class="contact-card">
+          <div class="contact-card-icon cc-amber">⭐</div>
+          <div>
+            <div class="contact-card-label">Google Rating</div>
+            <div class="contact-card-val">4.9★ — 184 Verified Reviews</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon cc-purple">📍</div>
+          <div>
+            <div class="contact-card-label">Address</div>
+            <div class="contact-card-val">Banga Rd, opp. Gurdwara Singh Sabha, Hargobind Nagar, Phagwara 144401</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-card reveal-right">
+        <div class="form-title">Send Us a Message</div>
+        <div id="contact-form">
+          <div class="form-row" style="margin-bottom:.75rem">
+            <input class="form-input" type="text" placeholder="Your Name" id="cf-name">
+            <input class="form-input" type="tel" placeholder="Phone Number" id="cf-phone">
+          </div>
+          <input class="form-input" type="email" placeholder="Email Address" style="margin-bottom:.75rem" id="cf-email">
+          <select class="form-input" style="margin-bottom:.75rem" id="cf-dept">
+            <option value="">Select Department</option>
+            <option>General Consultation</option>
+            <option>Diabetes Care</option>
+            <option>Child Care</option>
+            <option>Emergency</option>
+            <option>Preventive Checkup</option>
+            <option>Blood Pressure</option>
+          </select>
+          <textarea class="form-input" placeholder="Your message or symptoms..." style="margin-bottom:.75rem;resize:vertical;min-height:100px" id="cf-msg"></textarea>
+          <button class="btn-book" onclick="submitContact()">Send Message →</button>
+        </div>
+        <div class="form-success" id="form-success">
+          <div class="big-check">✅</div>
+          <div style="font-size:1.1rem;font-weight:600;margin-bottom:.5rem">Message Sent!</div>
+          <div style="color:var(--text-muted);font-size:.9rem">We'll get back to you within 24 hours. For urgent matters, please call or WhatsApp us directly at +91 98885 04948.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Navjeevan <span>Clinic</span></div>
+      <p class="footer-desc">Phagwara's most trusted family clinic run by Dr. Ramandeep Singh. Providing compassionate, evidence-based healthcare to families across Phagwara, Kapurthala district, and Punjab since years.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">📘</a>
+        <a href="#" class="social-btn">📷</a>
+        <a href="https://wa.me/919888504948" class="social-btn">💬</a>
+        <a href="#" class="social-btn">▶️</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">General Consultation</a></li>
+        <li><a href="#services">Diabetes Care</a></li>
+        <li><a href="#services">Child Care</a></li>
+        <li><a href="#services">Emergency Care</a></li>
+        <li><a href="#services">Preventive Checkup</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#doctor">About Doctor</a></li>
+        <li><a href="#testimonials">Patient Reviews</a></li>
+        <li><a href="#blog">Health Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+919888504948">+91 98885 04948</a></li>
+        <li><a href="https://wa.me/919888504948">WhatsApp: 98885 04948</a></li>
+        <li><a href="https://maps.app.goo.gl/mq8qXMqr4NgZEAjk9" target="_blank">Banga Rd, opp. Gurdwara Singh Sabha</a></li>
+        <li><a href="#">Hargobind Nagar, Phagwara</a></li>
+        <li><a href="#">Punjab — 144401</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Navjeevan Clinic | Dr. Ramandeep Singh. All rights reserved.</span>
+    <span>Best Doctor in Phagwara | Phagwara Clinic | Family Healthcare Punjab</span>
+  </div>
+</footer>
+ 
+<!-- FLOATING BUTTONS -->
+<!-- WhatsApp: correct number 919888504948 -->
+<a href="https://wa.me/919888504948" class="floating-whatsapp" target="_blank" title="WhatsApp Us">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.63"/></svg>
+</a>
+<!-- Call: correct number 919888504948 -->
+<a href="tel:+919888504948" class="floating-call" title="Emergency Call">
+  <svg width="26" height="26" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.9 11.5 19.79 19.79 0 01.85 3a2 2 0 012-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l.91-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.92z"/></svg>
+</a>
+ 
+<script>
+// PAGE LOADER
+window.addEventListener('load',()=>{
+  const fill=document.getElementById('loader-fill');
+  fill.style.width='100%';
+  setTimeout(()=>{
+    const loader=document.getElementById('loader');
+    loader.style.opacity='0';
+    setTimeout(()=>loader.style.display='none',500);
+  },800);
+});
+ 
+// CUSTOM CURSOR
+const cursor=document.getElementById('cursor');
+const ring=document.getElementById('cursor-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cursor.style.left=mx-6+'px';cursor.style.top=my-6+'px';
+});
+function animRing(){
+  rx+=(mx-rx)*.12;ry+=(my-ry)*.12;
+  ring.style.left=rx-18+'px';ring.style.top=ry-18+'px';
+  requestAnimationFrame(animRing);
+}
+animRing();
+document.querySelectorAll('a,button,.service-card,.blog-card,.faq-q').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cursor.style.transform='scale(2)';ring.style.transform='scale(1.5)';});
+  el.addEventListener('mouseleave',()=>{cursor.style.transform='scale(1)';ring.style.transform='scale(1)';});
+});
+ 
+// HAMBURGER
+document.getElementById('hamburger').addEventListener('click',()=>{
+  document.getElementById('nav-links').classList.toggle('open');
+});
+ 
+// SET MIN DATE
+const dp=document.getElementById('date-picker');
+if(dp){dp.min=new Date().toISOString().split('T')[0]}
+ 
+// SCROLL REVEAL
+const revealEls=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible')}});
+},{threshold:0.15});
+revealEls.forEach(el=>obs.observe(el));
+ 
+// COUNTER ANIMATION
+function animateCounter(el){
+  const target=parseFloat(el.dataset.target);
+  const isDecimal=el.dataset.decimal==='true';
+  const isBig=target>100;
+  const duration=1800;
+  const startTime=Date.now();
+  const tick=()=>{
+    const elapsed=Date.now()-startTime;
+    const prog=Math.min(elapsed/duration,1);
+    const eased=1-Math.pow(1-prog,3);
+    const current=target*eased;
+    if(isDecimal){
+      el.textContent=current.toFixed(1);
+    } else if(isBig){
+      el.textContent=Math.floor(current).toLocaleString()+'+';
+    } else {
+      el.textContent=Math.floor(current);
+    }
+    if(prog<1)requestAnimationFrame(tick);
+    else{
+      if(target===15)el.textContent='15+';
+      else if(target===24)el.textContent='24/7';
+      else if(target===10000)el.textContent='10K+';
+    }
+  };
+  tick();
+}
+const counterObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.animated){
+      e.target.dataset.animated='true';
+      animateCounter(e.target);
+    }
+  });
+},{threshold:0.5});
+document.querySelectorAll('[data-target]').forEach(el=>counterObs.observe(el));
+ 
+// TESTIMONIALS MARQUEE
+const track=document.getElementById('testimonials-track');
+if(track){
+  const clone=track.innerHTML;
+  track.innerHTML+=clone;
+  let pos=0;
+  setInterval(()=>{
+    pos+=0.4;
+    if(pos>=track.scrollWidth/2)pos=0;
+    track.style.transform=`translateX(-${pos}px)`;
+  },16);
+}
+ 
+// FAQ
+function toggleFaq(q){
+  const item=q.parentElement;
+  const ans=item.querySelector('.faq-a');
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{
+    i.classList.remove('open');
+    i.querySelector('.faq-a').classList.remove('open');
+  });
+  if(!wasOpen){
+    item.classList.add('open');
+    ans.classList.add('open');
+  }
+}
+ 
+// BOOK APPOINTMENT — correct WhatsApp number
+function bookAppointment(){
+  const n=document.getElementById('hero-name').value;
+  const p=document.getElementById('hero-phone').value;
+  if(!n||!p){alert('Please fill in your name and phone number.');return;}
+  const msg=`Hello Navjeevan Clinic! I'd like to book an appointment.%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}`;
+  window.open(`https://wa.me/919888504948?text=${msg}`,'_blank');
+}
+ 
+// CONTACT FORM
+function submitContact(){
+  const n=document.getElementById('cf-name').value;
+  const p=document.getElementById('cf-phone').value;
+  if(!n||!p){alert('Please fill in name and phone number.');return;}
+  document.getElementById('contact-form').style.display='none';
+  document.getElementById('form-success').style.display='block';
+}
+ 
+// SCROLL CTA helper
+function scrollTo(target){
+  document.querySelector(target)?.scrollIntoView({behavior:'smooth'});
+}
+ 
+// NAVBAR SHRINK ON SCROLL
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('navbar');
+  if(window.scrollY>80){
+    nav.style.padding='0 2rem';
+  } else {
+    nav.style.padding='0 2rem';
+  }
+});
+</script>
+ 
+<!-- SCHEMA MARKUP — updated with correct Navjeevan Clinic details -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MedicalClinic",
+  "name":"Navjeevan Clinic",
+  "description":"Phagwara's most trusted family clinic run by Dr. Ramandeep Singh. Providing compassionate, modern healthcare for families across Phagwara and Punjab.",
+  "telephone":"+91-98885-04948",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Banga Rd, opp. Gurdwara Singh Sabha, old sabzi mandi, Patel Nagar",
+    "addressLocality":"Phagwara",
+    "addressRegion":"Punjab",
+    "postalCode":"144401",
+    "addressCountry":"IN"
+  },
+  "geo":{
+    "@type":"GeoCoordinates",
+    "latitude":"31.2194778",
+    "longitude":"75.7767837"
+  },
+  "openingHours":[
+    "Mo-We 08:00-14:00",
+    "Mo-We 15:00-20:00",
+    "Th 08:00-14:00",
+    "Th 16:00-20:00",
+    "Fr-Sa 08:00-14:00",
+    "Fr-Sa 15:00-20:00",
+    "Su 09:00-13:00"
+  ],
+  "hasMap":"https://maps.app.goo.gl/mq8qXMqr4NgZEAjk9",
+  "medicalSpecialty":"General Practice",
+  "physician":{
+    "@type":"Physician",
+    "name":"Dr. Ramandeep Singh",
+    "medicalSpecialty":"General Practice"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.9",
+    "reviewCount":"184"
+  }
+}
+</script>
+</body>
+</html>
